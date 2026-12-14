@@ -20,13 +20,13 @@ internal sealed class PhaseFlowAttribute : Attribute
 internal enum PhaseFlowKind : int
 {
     None = 0,
-    ValueReader = 1 << 0,
-    ContainerReader = 1 << 1,
-    AnyReader = 1 << 2,
-    CloseOwner = 1 << 3,
+    Standby = 1 << 0,
+    Reader = 1 << 1,
+    //AnyReader = 1 << 2,
+    //CloseOwner = 1 << 3,
     Disposed = 1 << 4,
 
     Relay = 1 << 10,
-    AnotherHandle = 1 << 11,
-    Clean = 1 << 12,
+    //AnotherHandle = 1 << 11,
+    //Clean = 1 << 12,
 }

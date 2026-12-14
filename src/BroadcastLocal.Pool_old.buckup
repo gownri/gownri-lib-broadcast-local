@@ -1,4 +1,5 @@
-﻿#define EXCESSIVE_TAG_SAFE
+﻿/*
+#define EXCESSIVE_TAG_SAFE
 using BroadcastLocal.Attributes;
 using System;
 using System.Runtime.CompilerServices;
@@ -439,3 +440,4 @@ internal sealed partial class BroadcastLocal<T>
     }
 }
 
+*/

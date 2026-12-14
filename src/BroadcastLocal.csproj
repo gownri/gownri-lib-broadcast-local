@@ -7,11 +7,15 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="BroadcastLocal.Pool_old.buckup" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.1.2" />
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Module\" />
+    <Folder Include="Tests\" />
   </ItemGroup>
 
 </Project>
